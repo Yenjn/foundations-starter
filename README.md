@@ -15,3 +15,21 @@ Trace nested loops and predict their output by keeping track of the execution of
 Write Python programs using nested loops to solve problems
 Learn how to make a new line or keep elements in one line.
 
+3. In-class Activity Plan
+Students will participate in a "Predict the Output" activity. Before running the code, students will predict the output and identify which conditions will be evaluated. They will then compare their predictions with the actual results.
+Step 1: 
+Students will receive a short code example containing an if, multiple elif statements, and an else statement.
+Prompt: "If more than one condition is true, which block will Python execute? Will Python continue checking the remaining conditions after finding the first true condition? "
+Students will predict the output before running the code and discuss their reasoning with a partner.
+This step help students understand that an if/elif/else structure executes only the first matching branch.
+Step 2:
+Students will receive several conditional expressions involving and, or, and not.
+Prompt: "What is the result of each expression? How does changing and to or affect the condition? What happens when "not is added?"
+Students will evaluate the expressions, record their predictions, and compare their answers with classmates.
+This step helps students understand how logical operators combine or reverse Boolean values.
+Step 3: 
+Students will compare two short programs that use different conditional expressions and may produce different outputs.
+Prompt: "Why do these two programs produce different results? Which conditions are true, and which branch is executed?"
+Students will explain their reasoning and identify any mistakes in their original predictions.
+This step allows students to apply their understanding of conditional statements and logical operators to more complex examples.
+

@@ -6,8 +6,8 @@ This project contains two learning materials designed for students in CSC110. Th
 
 The two selected topics are:
 
-1. **Homework Assignment: Nested Loops — Classroom Seating Chart Generator**
-2. **In-Class Activity: Conditional Statements — Predict the Output**
+1. **Homework Assignment: Nested Loops **
+2. **In-Class Activity: Conditional Statements **
 
 The homework assignment gives students an opportunity to write a complete Python program using nested loops. The in-class activity allows students to practice tracing code, predicting program output, and explaining how conditional statements and logical operators work.
 
@@ -67,17 +67,17 @@ Students will complete three functions:
 
 | File | Description |
 |---|---|
-| `homework_instructions.md` | Assignment objective, learning outcomes, task descriptions, examples, testing instructions, and submission checklist. |
-| `homework_starter.py` | Starter code containing the required functions and TODO sections for students to complete. |
-| `homework_solution.py` | Example solution demonstrating one valid implementation of the assignment. |
+| `Homework_instructions.md` | Assignment objective, learning outcomes, task descriptions, examples, testing instructions, and submission checklist. |
+| `Homework_starter.py` | Starter code containing the required functions and TODO sections for students to complete. |
+| `Homework_solution.py` | Example solution demonstrating one valid implementation of the assignment. |
 
 ### How to Run the Homework
 
 Students should use the starter file to complete the assignment.
 
-1. Download `homework_starter.py`.
+1. Download `Homework_starter.py`.
 2. Open the file in a Python editor or IDE.
-3. Read `homework_instructions.md` before writing code.
+3. Read `Homework_instructions.md` before writing code.
 4. Complete the TODO sections in the starter file.
 5. Save the completed program.
 6. Run the program and test it with different inputs.
@@ -85,7 +85,7 @@ Students should use the starter file to complete the assignment.
 To run the example solution, use:
 
 ```bash
-python homework_solution.py
+python Homework_solution.py
 ```
 
 The program uses standard Python features and does not require additional libraries.
@@ -173,158 +173,52 @@ Students also create their own conditional example and exchange it with another 
 
 | File | Description |
 |---|---|
-| `activity_prompts.md` | Student-facing activity instructions, code examples, prediction questions, and reflection questions. |
-| `instructor_guide.md` | Instructor learning goals, materials, activity sequence, teaching prompts, answer key, and evidence of learning. |
+| `Activity_prompts.md` | Student-facing activity instructions, code examples, prediction questions, and reflection questions. |
+| `Instructor_guide.md` | Instructor learning goals, materials, activity sequence, teaching prompts, answer key, and evidence of learning. |
 
 ### How to Use the Activity Materials
 
 **For students:**
 
-1. Open `activity_prompts.md`.
+1. Open `Activity_prompts.md`.
 2. Read each code example carefully.
 3. Predict the output before running the code.
 4. Record which conditions are true or false.
 5. Compare predictions with a partner.
 6. Run the code and discuss any differences.
-7. Complete the final reflection questions.
 
 **For instructors:**
 
-1. Open `instructor_guide.md` before the activity.
+1. Open `Instructor_guide.md` before the activity.
 2. Prepare the student activity prompts and a Python environment.
 3. Follow the activity sequence from introduction to wrap-up.
 4. Use the provided questions to guide student discussions.
 5. Refer to the answer key to review expected results.
 6. Use the evidence of learning section to identify whether students understand the concepts or still have misconceptions.
 
-The activity is designed for use in a classroom with computers and does not require additional physical materials.
-
 ---
 
-## 3. Project Development: Prototypes
-
-The project was developed through multiple stages.
-
-### Prototype I
-
-Prototype I represents the initial development of both learning materials.
-
-It includes:
-
-- An early working draft of the homework's core task: generating a classroom seating chart using nested loops.
-- An initial version of the activity's main exercise: predicting the output of an `if/elif/else` program.
-
-The purpose of this stage is to establish the main ideas and test whether the selected exercises are appropriate for CSC110 students.
-
-### Prototype II
-
-Prototype II develops the initial ideas into more complete learning materials.
-
-It includes:
-
-- Detailed homework instructions.
-- Homework starter code.
-- An example homework solution.
-- Student-facing activity prompts.
-- An instructor guide with teaching steps and an answer key.
-
-This stage focuses on making both assignments clear, consistent, and ready for another student or instructor to use.
-
----
-
-## 4. Repository Structure
-
-The repository is organized into the following files and folders:
-
-```text
-CSC110-Learning-by-Crafting/
-│
-├── README.md
-│
-├── proposal.md
-│
-├── Prototype_I/
-│   ├── homework_draft.py
-│   └── activity_first_draft.md
-│
-├── Prototype_II/
-│   ├── homework_instructions.md
-│   ├── homework_starter.py
-│   ├── homework_solution.py
-│   ├── activity_prompts.md
-│   └── instructor_guide.md
-│
-└── Final/
-    ├── homework_instructions.md
-    ├── homework_starter.py
-    ├── homework_solution.py
-    ├── activity_prompts.md
-    └── instructor_guide.md
-```
-
-**Note:** The Prototype I, Prototype II, and Final folders should contain the corresponding versions of the project materials. The final files should be the most complete and updated versions.
-
----
-
-## 5. How to Run and Access the Project
+## 4. How to Run and Access the Project
 
 ### Running the Python Program
 
-The homework solution can be run using Python 3.
-
-Open a terminal in the project directory and enter:
-
-```bash
-python homework_solution.py
-```
-
-Students should complete and run `homework_starter.py` instead of submitting the example solution.
+The homework solution can be run using Thonny.
 
 ### Accessing the Activity
 
 The student activity is available in:
 
 ```text
-Final/activity_prompts.md
+Activity_prompts.md
 ```
 
 The instructor guide is available in:
 
 ```text
-Final/instructor_guide.md
+Instructor_guide.md
 ```
 
-Both files can be opened directly in GitHub or downloaded as Markdown files.
+Both files can be opened directly in GitHub.
 
-The code examples in the activity prompts can be copied into a Python editor and run during the activity.
-
+The code examples in the activity prompts can be copied into Thonny and run during the activity.
 ---
-
-## 6. Development and GitHub Commits
-
-The project is maintained in a GitHub repository.
-
-The commit history documents the development and improvement of the learning materials.
-
-Suggested commit sequence:
-
-1. `Add initial project proposal and homework plan`
-2. `Add homework instructions and starter code`
-3. `Add homework example solution`
-4. `Add conditional activity prompts`
-5. `Add instructor guide and answer key`
-6. `Update README and organize final project files`
-
-A screenshot of the GitHub repository and its commit history should be included with the project submission to demonstrate the development process and the required commits.
-
----
-
-## 7. Final Project Summary
-
-This project provides two complementary learning experiences for CSC110 students.
-
-The homework assignment focuses on nested loops. Students apply the concept by writing a program that generates a classroom seating chart, allowing them to practice loop control, functions, and structured output.
-
-The in-class activity focuses on conditional statements. Students predict program output, evaluate Boolean expressions, compare different conditional structures, and explain their reasoning.
-
-Together, these materials support students in developing both practical programming skills and a deeper understanding of how Python code executes.

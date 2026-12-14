@@ -33,7 +33,7 @@ Students may confuse the meanings of `and`, `or`, and `not`.
 
 The instructor should prepare:
 
-- Student activity handout (`activity_prompts.md`).
+- Student activity handout (`Activity_prompts.md`).
 - A computer or projector to display Python code.
 - Paper or a digital document for students to write their answers.
 

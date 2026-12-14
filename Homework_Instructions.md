@@ -36,7 +36,7 @@ You may write a short plan or pseudocode before beginning your implementation.
 
 ## Assignment Requirements
 
-You must complete the three functions provided in `homework_starter.py`:
+You must complete the three functions provided in `Homework_starter.py`:
 
 1. `get_seating_info()`
 2. `print_seating_chart(rows, seats_per_row)`
@@ -164,4 +164,4 @@ Also test zero and negative inputs to make sure the program asks the user to ent
 
 ## Submission
 
-Submit your completed `homework_starter.py` file.
+Submit your completed `Homework_starter.py` file.
